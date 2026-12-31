@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0e2742">
+  <title>Thư gửi Thanh Thảo · Ngọc Hiếu</title>
+  <link rel="icon" href="assets/seal.svg">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="tet" aria-hidden="true"></canvas>
+  <main id="scene" aria-label="Thư chúc năm mới" tabindex="0">
+    <div id="envelope">
+      <div id="front" role="img" aria-label="Phong bì từ Ngọc Hiếu gửi Thanh Thảo">
+        <span class="from">Ngọc Hiếu</span>
+        <span class="to">Thanh Thảo</span>
+        <span class="rule">✦</span>
+        <div class="gleam"></div>
+      </div>
+      <div id="reverse" hidden>
+        <div id="liner"></div>
+        <div id="inside"></div>
+        <div id="insert" class="paper"><div class="picture"></div></div>
+        <div id="pocket"></div>
+        <div id="lid"><div></div><img src="assets/seal.svg" alt="" id="seal"></div>
+        <div id="wax"></div>
+      </div>
+    </div>
+    <article id="letter" hidden aria-label="Lời chúc năm mới của Ngọc Hiếu">
+      <div class="paper" id="half"><div class="picture"></div></div>
+      <div id="corner"></div>
+    </article>
+    <div id="pen" hidden><div></div></div>
+  </main>
+  <aside id="label">
+    <h1>Thư gửi Thanh Thảo</h1>
+    <div>từ Ngọc Hiếu</div>
+    <time datetime="2026-12-31">ngày 31 tháng 12, 2026</time>
+  </aside>
+  <nav aria-label="Điều khiển">
+    <button id="skip">Mở thư ngay</button>
+    <button id="music" aria-label="Tắt nhạc" aria-pressed="true">
+      <svg viewBox="0 0 24 24"><path d="M4 9h3l5-5v16l-5-5H4z"/><path id="waves" d="M16 8q4 4 0 8m3-11q7 7 0 14"/><path id="mute" d="M16 9l6 6m0-6-6 6"/></svg>
+    </button>
+    <button id="exit" title="Quay lại phong bì"><svg viewBox="0 0 24 24"><path d="M15 4l-8 8 8 8"/></svg>Thoát</button>
+  </nav>
+  <div id="hint" role="status">Nhấn giữ để mở · kéo để xoay</div>
+  <div id="pager" hidden>
+    <button id="prev" aria-label="Trang trước"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button>
+    <span id="count" aria-live="polite"></span>
+    <button id="next" aria-label="Trang sau"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button>
+  </div>
+  <div id="zoom" hidden>
+    <button id="plus" aria-label="Phóng to"><svg viewBox="0 0 24 24"><path d="M12 3v18M3 12h18"/></svg></button>
+    <button id="fit" aria-label="Xem trọn lá thư"><svg viewBox="0 0 24 24"><path d="M4 4l6 6m-6 0V4h6m4 10 6 6m-6 0h6v-6"/></svg></button>
+    <button id="minus" aria-label="Thu nhỏ"><svg viewBox="0 0 24 24"><path d="M3 12h18"/></svg></button>
+  </div>
+  <audio id="song" src="assets/mai.mp3" loop preload="auto"></audio>
+  <script src="sky.js"></script>
+  <script src="message.js"></script>
+  <script src="letter.js"></script>
+</body>
+</html>
